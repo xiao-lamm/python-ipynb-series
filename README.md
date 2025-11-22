@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hướng dẫn cài đặt Python + Jupyter để học Python cho người mới
 ## 1. Clone repo này về máy tính của bạn:
 ```bash
@@ -80,3 +81,7 @@ hoặc sử dụng trực tiếp trong VS Code
   - Bài tập bài 2: Exercise\Bai2_CuPhapCoBan_Practice.ipynb
   - Bài tập bài 3 phần 1: Exercise\Bai3_CauTrucDieuKhien_Practice01.ipynb
   - Bài tập bài 3 phần 2: Exercise\Bai3_CauTrucDieuKhien_Practice02.ipynb
+=======
+# python-ipynb-series
+Python nhập môn
+>>>>>>> 4cf0db9e62c49693dbdafc40dcdb972fa09f7aa5
